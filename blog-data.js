@@ -1,13 +1,5 @@
 window.BLOG_POSTS = [
   {
-    "slug": "dhfdbjdfhdhfhdj",
-    "title": "dhfdbjdfhdhfhdj",
-    "category": "Research",
-    "date": "31 December 2026",
-    "excerpt": "gdfgvghfdhggh",
-    "art": "Research"
-  },
-  {
     "slug": "understanding-toxicology",
     "title": "Understanding Toxicology: The Science of Chemical Exposure and Human Health",
     "category": "Toxicology",
