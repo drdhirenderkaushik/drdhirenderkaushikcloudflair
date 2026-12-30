@@ -1,0 +1,7 @@
+{
+  "name": "drdhirenderkaushik",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "vars": { "GITHUB_REPO": "drdhirenderkaushik/drdhirenderkaushikcloudflair", "GITHUB_BRANCH": "main" }
+}

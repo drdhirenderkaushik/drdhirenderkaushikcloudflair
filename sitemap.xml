@@ -1,11 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://YOUR-DOMAIN.example/</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/about.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/professional-profile.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/research.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/achievements.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/media.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/blog/</loc></url>
-<url><loc>https://YOUR-DOMAIN.example/contact.html</loc></url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/about</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/achievements</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/blog/</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/blog/medicinal-plants-and-phytochemistry</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/blog/pharmacology-and-evidence</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/blog/understanding-toxicology</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/contact</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/media</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/professional-profile</loc></url><url><loc>https://drdhirenderkaushik.gurugramuniversity.workers.dev/research</loc></url></urlset>
